@@ -1,3 +1,3 @@
 Welcome to the trace wiki!
 
-[[https://user-images.githubusercontent.com/36441664/84530787-b5882500-ad0d-11ea-905a-6577bc444344.jpg]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84530787-b5882500-ad0d-11ea-905a-6577bc444344.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Branching#Konsep]]
